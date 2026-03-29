@@ -27,7 +27,7 @@
   "homepage": "https://github.com/Skamaniak/TodoistChromeExtension#readme",
   "devDependencies": {
     "deep-equal": "^2.0.2",
-    "eslint": "^6.8.0",
+    "eslint": "^10.0.3",
     "mocha": "^7.1.1"
   }
 }
